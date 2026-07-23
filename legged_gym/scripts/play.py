@@ -150,7 +150,7 @@ def play(args):
     # =============================
     # 视频
     # =============================
-    video_path = "go2_play1.mp4"
+    video_path = "g1_play1.mp4"
 
     writer = imageio.get_writer(
         video_path,
